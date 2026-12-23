@@ -8,6 +8,7 @@ on:
     - cron: "43 12 * * *"
     - cron: "23 17 * * *"
   push:
+    branches: [main]
     # Check changes to the tool itself right away.
     paths: [digest.py, ".github/workflows/daily.yml"]
   workflow_dispatch:
