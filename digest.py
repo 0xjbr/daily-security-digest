@@ -41,13 +41,14 @@ def cell(text):
 
 
 def table(items):
-    rows = ["| CVE | Product | Vulnerability | Added | Fix due |", "|---|---|---|---|---|"]
+    rows = ["| CVE | Product | Vulnerability | Added | Fix due | Ransomware |", "|---|---|---|---|---|---|"]
     for v in items:
         cve = cell(v["cveID"])
         product = cell(f"{v.get('vendorProject', '')} {v.get('product', '')}")
+        ransomware = "**Yes**" if v.get("knownRansomwareCampaignUse") == "Known" else "-"
         rows.append(
             f"| [{cve}](https://nvd.nist.gov/vuln/detail/{cve}) | {product} "
-            f"| {cell(v.get('vulnerabilityName', ''))} | {v['dateAdded']} | {v.get('dueDate') or '-'} |"
+            f"| {cell(v.get('vulnerabilityName', ''))} | {v['dateAdded']} | {v.get('dueDate') or '-'} | {ransomware} |"
         )
     return "\n".join(rows)
 
