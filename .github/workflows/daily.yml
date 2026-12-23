@@ -1,0 +1,40 @@
+name: Daily digest
+
+on:
+  schedule:
+    # 09:17, 15:43 and 20:23 in Riyadh. The first run that works writes the day's
+    # digest; the others are backups, since GitHub can delay or drop a run.
+    - cron: "17 6 * * *"
+    - cron: "43 12 * * *"
+    - cron: "23 17 * * *"
+  push:
+    # Check changes to the tool itself right away.
+    paths: [digest.py, ".github/workflows/daily.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Riyadh
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 digest.py
+      - name: Commit and push
+        run: |
+          git config user.name "0xjbr"
+          git config user.email "45270893+0xjbr@users.noreply.github.com"
+          git add digests data README.md
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "Digest for $(date +%F)"
+          git push
