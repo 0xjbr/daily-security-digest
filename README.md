@@ -7,7 +7,7 @@ An automated daily digest of vulnerabilities that attackers are exploiting right
 ## Latest
 
 <!-- latest:start -->
-**[2026-12-24](digests/2026/12/2026-12-24.md)**
+**[2026-12-25](digests/2026/12/2026-12-25.md)**
 
 - Catalog version: 2026.12.23
 - Total known exploited vulnerabilities: 1867
