@@ -7,24 +7,24 @@ An automated daily digest of vulnerabilities that attackers are exploiting right
 ## Latest
 
 <!-- latest:start -->
-**[2026-12-29](digests/2026/12/2026-12-29.md)**
+**[2026-12-30](digests/2026/12/2026-12-30.md)**
 
-- Catalog version: 2026.12.23
-- Total known exploited vulnerabilities: 1867
+- Catalog version: 2026.12.29
+- Total known exploited vulnerabilities: 1874
 - Used in ransomware campaigns: 366
 
 | CVE | Product | Vulnerability | Added | Fix due | Ransomware |
 |---|---|---|---|---|---|
+| [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | pluginsGLPI GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | - |
+| [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | Validator Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | - |
+| [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | CAREL boss Supervisors | CAREL boss Supervisors Use of Weak Credentials Vulnerability | 2026-12-29 | 2027-01-01 | - |
+| [CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | GLPI Project / Teclib GLPI | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | 2026-12-29 | 2027-01-01 | - |
+| [CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | Rocket Software Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | 2026-12-28 | 2026-12-31 | - |
+| [CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | SonicWall SMA1000 Appliances | SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-28 | 2026-12-31 | - |
+| [CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | Six Apart Movable Type | Six Apart Movable Type Code Injection Vulnerability | 2026-12-28 | 2026-12-31 | - |
 | [CVE-2026-156442](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | Quantum CatDV | Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | 2026-12-23 | 2026-12-26 | - |
 | [CVE-2026-156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | Quantum CatDV | Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | 2026-12-23 | 2026-12-26 | - |
 | [CVE-2026-144980](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | Six Apart Movable Type | Six Apart Movable Type Observable Discrepancy Vulnerability | 2026-12-23 | 2026-12-26 | - |
-| [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | Six Apart Movable Type | Six Apart Movable Type OS Command Injection Vulnerability | 2026-12-23 | 2026-12-26 | - |
-| [CVE-2026-145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | Apple iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerability | 2026-12-22 | 2026-12-25 | - |
-| [CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | ServiceNow ServiceNow AI Platform | ServiceNow AI Platform Unsafe Reflection Vulnerability | 2026-12-22 | 2026-12-25 | - |
-| [CVE-2026-155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | Mitel MiCollab | Mitel MiCollab Untrusted Search Path Vulnerability | 2026-12-18 | 2026-12-21 | - |
-| [CVE-2026-155112](https://nvd.nist.gov/vuln/detail/CVE-2026-155112) | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability | 2026-12-18 | 2026-12-21 | - |
-| [CVE-2026-155111](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | Mitel MiCollab | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability | 2026-12-18 | 2026-12-21 | - |
-| [CVE-2026-152079](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | Acronis Acronis Backup | Acronis Backup OS Command Injection Vulnerability | 2026-12-18 | 2027-01-01 | - |
 <!-- latest:end -->
 
 ## How it works
