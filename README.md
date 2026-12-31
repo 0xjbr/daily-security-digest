@@ -7,14 +7,15 @@ An automated daily digest of vulnerabilities that attackers are exploiting right
 ## Latest
 
 <!-- latest:start -->
-**[2026-12-31](digests/2026/12/2026-12-31.md)**
+**[2027-01-01](digests/2027/01/2027-01-01.md)**
 
-- Catalog version: 2026.12.30
-- Total known exploited vulnerabilities: 1882
+- Catalog version: 2026.12.31
+- Total known exploited vulnerabilities: 1883
 - Used in ransomware campaigns: 366
 
 | CVE | Product | Vulnerability | Added | Fix due | Ransomware |
 |---|---|---|---|---|---|
+| [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | Halo Service Solutions HaloPSA | Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-31 | 2027-01-03 | - |
 | [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | PaperCut PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerability | 2026-12-30 | 2027-01-02 | - |
 | [CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) | PaperCut MF | PaperCut MF Deserialization of Untrusted Data Vulnerability | 2026-12-30 | 2027-01-02 | - |
 | [CVE-2026-160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) | PaperCut NG/MF | PaperCut MF External Control of File Name or Path Vulnerability | 2026-12-30 | 2027-01-13 | - |
@@ -24,7 +25,6 @@ An automated daily digest of vulnerabilities that attackers are exploiting right
 | [CVE-2026-107105](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | Trellix Trellix HX Console | Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-30 | 2027-01-02 | - |
 | [CVE-2026-107101](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) | Trellix Trellix HX Console | Trellix HX Console Authentication Bypass by Spoofing Vulnerability | 2026-12-30 | 2027-01-02 | - |
 | [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | pluginsGLPI GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | - |
-| [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | Validator Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | - |
 <!-- latest:end -->
 
 ## How it works
